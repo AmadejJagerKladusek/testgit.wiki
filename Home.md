@@ -16,6 +16,6 @@ It is a long established fact that a reader will be distracted by the readable c
  veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
 
 ## Useful links
-[Lorem Ipsum website](https://www.lipsum.com/)
+* [Lorem Ipsum website](https://www.lipsum.com/)
 
-[Lorem Ipsum generated text](https://www.lipsum.com/feed/html)
+* [Lorem Ipsum generated text](https://www.lipsum.com/feed/html)
